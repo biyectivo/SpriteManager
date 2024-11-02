@@ -1,5 +1,5 @@
 
-#macro	SPRITEMANAGER_VERSION		"2024.9"
+#macro	SPRITEMANAGER_VERSION		"2024.11"
 
 
 function SpriteManager(_name="") constructor {
@@ -31,6 +31,7 @@ function SpriteManager(_name="") constructor {
 							started: false,
 							ended: false,
 							repeated_times: 0,
+							cumulative_repeated_times: 0,
 							callbacks: [],
 						};
 		array_push(self.states, _struct);
@@ -82,6 +83,7 @@ function SpriteManager(_name="") constructor {
 		self.max_counter = _state.num_frames;
 		_state.started = true;
 		_state.ended = false;
+		_state.repeated_times = 0;
 		if (time_source_exists(self.__ts)) time_source_destroy(self.__ts);
 	}
 	
@@ -125,11 +127,13 @@ function SpriteManager(_name="") constructor {
 						self.__owner.image_index = _index;
 						self.__owner.image_xscale = abs(self.__owner.image_xscale) * (_state.flip_horizontal ? -1 : 1);
 					}
-				
-				}
-				else if (_state.loops) {
-					_state.repeated_times += 1;
-				}
+					
+					if (_state.loops && self.counter > 0 && self.counter % self.max_counter == 1) {
+						_state.repeated_times += 1;
+						_state.cumulative_repeated_times += 1;
+					}
+					
+				}				
 				else {
 					_state.ended = true;
 				}

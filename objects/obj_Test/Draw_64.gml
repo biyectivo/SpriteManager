@@ -1,1 +1,2 @@
-draw_text(10, 10, string($"States: {self.num_states}, Active State: {self.am.get_active_state().state} {self.am.get_active_state().direction}"));
+var _state = self.am.get_active_state();
+draw_text(10, 10, string($"States: {self.num_states}, Active State: {_state.state} {_state.direction} Repeated times: {_state.repeated_times} Cumulative: {_state.cumulative_repeated_times} Started: {_state.started} Ended: {_state.ended}"));
