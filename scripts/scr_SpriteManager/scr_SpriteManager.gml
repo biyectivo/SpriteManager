@@ -96,7 +96,7 @@ function SpriteManager(_name="") constructor {
 					self.current_frame = (self.counter-1) % _state.num_frames;
 					var _index = _state.start_frame + self.current_frame * _state.increment;
 				
-					if (SPRITEMANAGER_VERBOSE) show_debug_message($"[SpriteManager] INFO: SpriteManager '{self.name}' State: {_state.state}, Direction: {_state.direction}: cc={self.counter} mc={self.max_counter} frame={self.current_frame} idx={_index}");
+					if (SPRITEMANAGER_VERBOSE) show_debug_message($"[SpriteManager] INFO: SpriteManager '{self.name}' State: {_state.state}, Direction: {_state.direction}: Counter:{self.counter} Max Counter:{self.max_counter} Current Frame:{self.current_frame} Start Frame:{_state.start_frame} Image Index:{_index}");
 					
 					// Process callbacks
 					for (var _i=0, _n=array_length(_state.callbacks); _i<_n; _i++) {
