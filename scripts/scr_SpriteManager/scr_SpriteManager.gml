@@ -1,4 +1,4 @@
-
+// Feather ignore all
 #macro	SPRITEMANAGER_VERSION		"2024.11"
 
 
@@ -32,19 +32,25 @@ function SpriteManager(_name="") constructor {
 							state: _state, 
 							direction: _direction, 
 							sprite: _sprite, 
-							start_frame: _start_frame, 
+							start_frame: _start_frame,
 							num_frames: _num_frames, 
 							delay: _delay,
 							delay_type: SPRITEMANAGER_TIME_SOURCE_DEFAULT_DELAY_TYPE,
 							time_source_parent: SPRITEMANAGER_TIME_SOURCE_DEFAULT_PARENT,
 							increment: _increment, 
 							loops: _loops, 
+							loop_boomerang: false,
 							flip_horizontal: _flip_horizontal,
 							started: false,
 							ended: false,
 							repeated_times: 0,
 							cumulative_repeated_times: 0,
 							callbacks: [],
+							
+							__: {
+								original_start_frame: _start_frame,
+								original_increment: _increment,
+							}
 						};
 		array_push(self.states, _struct);
 	}
@@ -113,6 +119,8 @@ function SpriteManager(_name="") constructor {
 		self.last_sprite = -1;
 		self.last_index = -1;
 		self.max_counter = _state.num_frames;
+		_state.start_frame = _state.__.original_start_frame;
+		_state.increment = _state.__.original_increment;
 		_state.started = true;
 		_state.ended = false;
 		_state.repeated_times = 0;
@@ -169,6 +177,15 @@ function SpriteManager(_name="") constructor {
 						_state.cumulative_repeated_times += 1;
 					}
 					
+					if (_state.loops && _state.loop_boomerang && self.counter % self.max_counter == 0) {
+						_state.increment *= -1;
+						if (_state.repeated_times % 2 == 1) {
+							_state.start_frame = _index;
+						}
+						else {
+							_state.start_frame = _state.__.original_start_frame;
+						}
+					}
 				}				
 				else {
 					_state.ended = true;

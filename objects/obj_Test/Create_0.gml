@@ -13,6 +13,10 @@ self.am.add_state("3", "Right",		spr_Test_Red,		0, 6, 20, -1);
 self.am.add_state("3", "Left",		spr_Test_Red,		5, 6, 20,-1,,true);
 self.am.add_state("4", "Right",		spr_Test_Red,		0, 6, 20, -1,false);
 self.am.add_state("4", "Left",		spr_Test_Red,		5, 6, 20,-1,false,true);
+self.am.add_state("5", "Right",		spr_Test_White,		0, 6, 20);
+self.am.add_state("5", "Left",		spr_Test_White,		0, 6, 20);
+
+self.am.get("5", "Left").loop_boomerang = true;
 
 self.num_states = array_length(self.am.states)/2;
 
