@@ -1,0 +1,1 @@
+draw_text(10, 10, string($"States: {self.num_states}, Active State: {self.am.get_active_state().state} {self.am.get_active_state().direction}"));
