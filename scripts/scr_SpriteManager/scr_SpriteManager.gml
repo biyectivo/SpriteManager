@@ -10,8 +10,9 @@ function SpriteManager(_name="") constructor {
 	self.current_frame = -1;
 	self.max_counter = -1;
 	
-	self.last_sprite = -1;
-	self.last_index = -1;
+	self.last_sprite = undefined;
+	self.last_index = undefined;
+	self.last_image_xscale = undefined;
 	
 	self.__owner = other;
 	self.__ts = undefined;
@@ -116,8 +117,9 @@ function SpriteManager(_name="") constructor {
 		var _state = self.states[self.current_state_index];
 		self.counter = 0;
 		self.current_frame = -1;
-		self.last_sprite = -1;
-		self.last_index = -1;
+		self.last_sprite = undefined;
+		self.last_index = undefined;
+		self.last_image_xscale = undefined;
 		self.max_counter = _state.num_frames;
 		_state.start_frame = _state.__.original_start_frame;
 		_state.increment = _state.__.original_increment;
@@ -129,18 +131,21 @@ function SpriteManager(_name="") constructor {
 	
 	/// @func	step([return_values=false])
 	/// @desc	performs a step of the animation. This method should be called on each frame of the object in the Step event. Does nothing if no active step has been set.
-	/// @param	{Bool}		_return_values		whether to return a struct of sprite index, image index and image xscale instead of setting the corresponding object variables. Optional - by default, false (hence the method will return undefined). Setting to true is useful to control manual drawing of the sprites (i.e. draw layered sprites when using multiple SpriteManagers, drawing to a surface etc.)
+	/// @param	{Bool}		[_return_values]		whether to return a struct of sprite index, image index and image xscale instead of setting the corresponding object variables. Optional - by default, false (hence the method will return undefined). Setting to true is useful to control manual drawing of the sprites (i.e. draw layered sprites when using multiple SpriteManagers, drawing to a surface etc.)
 	/// @return	{Struct}	undefined, or a struct of sprite index, image index and image xscale (if return_values is set to true)
 	static step = function(_return_values = false) {
 		if (self.current_state_index == -1)	return;
 		
 		var _state = self.states[self.current_state_index];
 		if (_state.started && !_state.ended) {
+			var _index = undefined;
 			if ((!time_source_exists(self.__ts) || (time_source_exists(self.__ts) && time_source_get_state(self.__ts) == time_source_state_stopped))) {
 				if (_state.loops || !_state.loops && self.counter < self.max_counter) {
 					self.counter += 1;
 					self.current_frame = (self.counter-1) % _state.num_frames;
 					var _index = _state.start_frame + self.current_frame * _state.increment;
+					if (_index < 0) _index = _state.num_frames+_index;
+					else _index = _index % sprite_get_number(_state.sprite);
 				
 					if (SPRITEMANAGER_VERBOSE) show_debug_message($"[SpriteManager] INFO: SpriteManager '{self.name}' State: {_state.state}, Direction: {_state.direction}: Counter:{self.counter} Max Counter:{self.max_counter} Current Frame:{self.current_frame} Start Frame:{_state.start_frame} Image Index:{_index}");
 					
@@ -165,6 +170,7 @@ function SpriteManager(_name="") constructor {
 					
 					self.last_sprite = _state.sprite;
 					self.last_index = _index;
+					self.last_image_xscale = abs(self.__owner.image_xscale) * (_state.flip_horizontal ? -1 : 1);
 					
 					if (!_return_values) {
 						self.__owner.sprite_index = _state.sprite;
@@ -186,20 +192,19 @@ function SpriteManager(_name="") constructor {
 							_state.start_frame = _state.__.original_start_frame;
 						}
 					}
-				}				
-				else {
-					_state.ended = true;
+					
+					if (!_state.loops && self.counter == self.max_counter) _state.ended = true;
 				}
 				
-				if (_return_values) return {sprite_index: _state.sprite, image_index: _index, image_xscale: abs(self.__owner.image_xscale) * (_state.flip_horizontal ? -1 : 1), state_data: _state};				
+				if (_return_values) return {sprite_index: _state.sprite, image_index: _index, image_xscale: abs(self.__owner.image_xscale) * (_state.flip_horizontal ? -1 : 1), state_data: _state};
 			}
 			else {
-				if (_return_values)	return {sprite_index: self.last_sprite, image_index: self.last_index, image_xscale: abs(self.__owner.image_xscale) * (_state.flip_horizontal ? -1 : 1),  state: _state};
+				if (_return_values)	return {sprite_index: self.last_sprite, image_index: self.last_index, image_xscale: self.last_image_xscale,  state_data: _state};
 			}
 		}
 		else {
-			if (_return_values)	return {sprite_index: self.last_sprite, image_index: self.last_index, image_xscale: abs(self.__owner.image_xscale) * (_state.flip_horizontal ? -1 : 1), state: _state};
-		}
+			if (_return_values)	return {sprite_index: self.last_sprite, image_index: self.last_index, image_xscale: self.last_image_xscale, state_data: _state};
+		}		
 	}
 	
 	/// @func	pause()

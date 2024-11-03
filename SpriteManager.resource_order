@@ -9,7 +9,8 @@
   "ResourceOrderSettings":[
     {"name":"Game","order":8,"path":"objects/Game/Game.yy",},
     {"name":"obj_Fruit","order":7,"path":"objects/obj_Fruit/obj_Fruit.yy",},
-    {"name":"obj_Test","order":3,"path":"objects/obj_Test/obj_Test.yy",},
+    {"name":"obj_Test_Automatic","order":3,"path":"objects/obj_Test_Automatic/obj_Test_Automatic.yy",},
+    {"name":"obj_Test_Manual","order":5,"path":"objects/obj_Test_Manual/obj_Test_Manual.yy",},
     {"name":"obj_Wall_1","order":9,"path":"objects/obj_Wall_1/obj_Wall_1.yy",},
     {"name":"obj_Wall_2","order":10,"path":"objects/obj_Wall_2/obj_Wall_2.yy",},
     {"name":"obj_Wall_3","order":11,"path":"objects/obj_Wall_3/obj_Wall_3.yy",},
