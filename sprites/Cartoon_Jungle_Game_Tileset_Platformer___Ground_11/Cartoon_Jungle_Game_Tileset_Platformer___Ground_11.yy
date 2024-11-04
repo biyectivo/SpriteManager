@@ -26,7 +26,7 @@
   "origin":4,
   "parent":{
     "name":"Art",
-    "path":"folders/Demo/Art.yy",
+    "path":"folders/Demo/Demo 1/Art.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

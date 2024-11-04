@@ -1,0 +1,4 @@
+draw_sprite_ext(self.animation_data.body.sprite_index, self.animation_data.body.image_index, self.x, self.y, self.animation_data.body.image_xscale, self.image_yscale, self.image_angle, self.image_blend, self.image_alpha);
+draw_sprite_ext(self.animation_data.head.sprite_index, self.animation_data.head.image_index, self.x, self.y, self.animation_data.head.image_xscale, self.image_yscale, self.image_angle, self.image_blend, self.image_alpha);
+draw_sprite_ext(self.animation_data.eyes.sprite_index, self.animation_data.eyes.image_index, self.x, self.y, self.animation_data.eyes.image_xscale, self.image_yscale, self.image_angle, self.image_blend, self.image_alpha);
+draw_sprite_ext(self.animation_data.hair.sprite_index, self.animation_data.hair.image_index, self.x, self.y, self.animation_data.hair.image_xscale, self.image_yscale, self.image_angle, self.image_blend, self.image_alpha);
