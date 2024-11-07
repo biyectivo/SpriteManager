@@ -19,8 +19,8 @@
   ],
   "name":"room_Test",
   "parent":{
-    "name":"Technical",
-    "path":"folders/Technical.yy",
+    "name":"Testing",
+    "path":"folders/Testing.yy",
   },
   "parentRoom":null,
   "physicsSettings":{

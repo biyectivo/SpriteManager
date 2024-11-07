@@ -6,7 +6,7 @@
   "name":"scr_StateMachine",
   "parent":{
     "name":"State Machine",
-    "path":"folders/State Machine.yy",
+    "path":"folders/Demo/State Machine.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

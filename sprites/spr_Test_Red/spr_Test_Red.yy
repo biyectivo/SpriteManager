@@ -30,8 +30,8 @@
   "nineSlice":null,
   "origin":4,
   "parent":{
-    "name":"Technical",
-    "path":"folders/Technical.yy",
+    "name":"Testing",
+    "path":"folders/Testing.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

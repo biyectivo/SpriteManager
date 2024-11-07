@@ -1,0 +1,56 @@
+
+switch(room) {
+	case room_Demo_1:
+		
+		break;
+	case room_Demo_2:
+	
+		var _w = display_get_gui_width();
+		var _h = display_get_gui_height();
+		
+		var _total_w = 100;
+		
+		draw_set_alpha(0.7);
+		draw_roundrect_color(_w/2 - _total_w/2, _h-30, _w/2 + _total_w/2, _h-5, #25131A, #25131A, false);
+		draw_set_alpha(1);
+		
+		
+		var _x0 = _w/2 - _total_w/2;
+		var _spacing = 5;
+		var _margin = 10;
+		var _n = 4;
+		
+		var _x1 = _x0 + _margin;
+		var _width = (_total_w - 2 * _margin - (_n-1) * _spacing)/_n;
+		
+		for (var _i=0; _i<_n; _i++) {
+			var _x2 = _x1 + _width;
+			draw_rectangle_color(_x1, _h-25, _x2, _h-10, #7D7071, #7D7071, #7D7071, #7D7071, false);
+			if (point_in_rectangle(device_mouse_x_to_gui(0), device_mouse_y_to_gui(0), _x1, _h-25, _x2, _h-10)) {
+				draw_rectangle_color(_x1, _h-25, _x2, _h-10, c_white, c_white, c_white, c_white, true);
+				if (obj_Human.inventory[_i] != undefined) {
+					draw_set_font(fnt_Test);
+					draw_set_halign(fa_center);
+					draw_set_valign(fa_bottom);
+					draw_text(_x1 + (_x2-_x1)/2, _h-35, obj_Human.inventory[_i].name);
+					
+					// callback
+					if (device_mouse_check_button_pressed(0, mb_left)) {
+						obj_Human.inventory[_i].callback();
+					}
+				}
+			}
+			
+			
+			if (obj_Human.inventory[_i] != undefined) {
+				draw_sprite(spr_Items, obj_Human.inventory[_i].image_index, _x1 + (_x2-_x1)/2 + 1, _h-18);
+				if (obj_Human.inventory[_i].worn) {
+					draw_rectangle_color(_x1, _h-25, _x2, _h-10, c_lime, c_lime, c_lime, c_lime, true);
+				}
+			}
+			
+			_x1 += (_width + _spacing);
+		}
+		
+		break;
+}

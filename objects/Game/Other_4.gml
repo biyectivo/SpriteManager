@@ -1,5 +1,10 @@
 
 switch(room) {
+	case room_Init:
+		//room_goto(room_Test);
+		//room_goto(room_Demo_1);
+		room_goto(room_Demo_2);
+		break;
 	case room_Demo_1:
 		self.timer = 0;
 		if (time_source_exists(self.ts))	time_source_destroy(self.ts);
@@ -14,5 +19,6 @@ switch(room) {
 		time_source_start(self.ts);
 		break;
 	case room_Demo_2:
+		layer_set_visible(layer_get_id("Collision"), false);
 		break;
 }

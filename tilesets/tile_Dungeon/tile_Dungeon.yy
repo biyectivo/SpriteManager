@@ -18,8 +18,8 @@
   "resourceType":"GMTileSet",
   "resourceVersion":"2.0",
   "spriteId":{
-    "name":"tile_set_1",
-    "path":"sprites/tile_set_1/tile_set_1.yy",
+    "name":"sprtile_Dungeon",
+    "path":"sprites/sprtile_Dungeon/sprtile_Dungeon.yy",
   },
   "spriteNoExport":false,
   "textureGroupId":{

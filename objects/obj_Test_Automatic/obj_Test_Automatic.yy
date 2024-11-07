@@ -12,8 +12,8 @@
   "name":"obj_Test_Automatic",
   "overriddenProperties":[],
   "parent":{
-    "name":"Technical",
-    "path":"folders/Technical.yy",
+    "name":"Testing",
+    "path":"folders/Testing.yy",
   },
   "parentObjectId":null,
   "persistent":false,

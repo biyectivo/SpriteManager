@@ -7,7 +7,6 @@
   "inheritLayers":false,
   "instanceCreationOrder":[
     {"name":"inst_7692520D","path":"rooms/room_Demo_1/room_Demo_1.yy",},
-    {"name":"inst_4B63A691","path":"rooms/room_Demo_1/room_Demo_1.yy",},
     {"name":"inst_4CB12750","path":"rooms/room_Demo_1/room_Demo_1.yy",},
     {"name":"inst_38139F89","path":"rooms/room_Demo_1/room_Demo_1.yy",},
     {"name":"inst_6093AA04","path":"rooms/room_Demo_1/room_Demo_1.yy",},
@@ -24,7 +23,6 @@
   "layers":[
     {"$GMRInstanceLayer":"","%Name":"Instances","depth":0,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
         {"$GMRInstance":"v1","%Name":"inst_7692520D","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_7692520D","objectId":{"name":"obj_Samurai","path":"objects/obj_Samurai/obj_Samurai.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":640.0,"y":448.0,},
-        {"$GMRInstance":"v1","%Name":"inst_4B63A691","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_4B63A691","objectId":{"name":"Game","path":"objects/Game/Game.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":-192.0,"y":0.0,},
         {"$GMRInstance":"v1","%Name":"inst_4CB12750","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_4CB12750","objectId":{"name":"obj_Wall_5","path":"objects/obj_Wall_5/obj_Wall_5.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":64.0,"y":512.0,},
         {"$GMRInstance":"v1","%Name":"inst_38139F89","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_38139F89","objectId":{"name":"obj_Wall_4","path":"objects/obj_Wall_4/obj_Wall_4.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":6.4999995,"x":1024.0,"y":159.99997,},
         {"$GMRInstance":"v1","%Name":"inst_6093AA04","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_6093AA04","objectId":{"name":"obj_Wall_4","path":"objects/obj_Wall_4/obj_Wall_4.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":6.4999995,"x":-64.0,"y":160.0,},

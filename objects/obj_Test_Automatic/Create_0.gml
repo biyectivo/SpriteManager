@@ -18,6 +18,11 @@ self.am.add_state("5", "Left",		spr_Test_White,		0, 6, 20);
 
 self.am.get("5", "Left").loop_boomerang = true;
 
+self.am.add_callback("1", "Right", 1, function() {
+	audio_play_sound(snd_Ding, 100, false);
+}, true);
+
+
 self.num_states = array_length(self.am.states)/2;
 
 self.curr_state = 4;
