@@ -18,7 +18,7 @@ switch(room) {
 		var _x0 = _w/2 - _total_w/2;
 		var _spacing = 5;
 		var _margin = 10;
-		var _n = 4;
+		var _n = array_length(obj_Human.inventory);
 		
 		var _x1 = _x0 + _margin;
 		var _width = (_total_w - 2 * _margin - (_n-1) * _spacing)/_n;
@@ -37,6 +37,18 @@ switch(room) {
 					// callback
 					if (device_mouse_check_button_pressed(0, mb_left)) {
 						obj_Human.inventory[_i].callback();
+					}
+					
+					// drop
+					if (device_mouse_check_button_pressed(0, mb_right)) {
+						if (obj_Human.inventory[_i].worn)		unwear(obj_Human,  obj_Human.inventory[_i].type);
+						mark_unworn(obj_Human, obj_Human.inventory[_i].key);
+						var _dir = irandom_range(20, 30);
+						var _angle = irandom_range(0, 359);
+						var _dx = lengthdir_x(_dir, _angle);
+						var _dy = lengthdir_y(_dir, _angle);
+						instance_create_layer(obj_Human.x + _dx, obj_Human.y + _dy, "Items", obj_Item, {key: obj_Human.inventory[_i].key})
+						obj_Human.inventory[_i] = undefined;
 					}
 				}
 			}

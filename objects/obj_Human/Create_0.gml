@@ -22,10 +22,10 @@ self.animation_data = {
 	"hair": {sprite_index: undefined, image_index: undefined, image_xscale: undefined},
 	
 	"chest": {sprite_index: undefined, image_index: undefined, image_xscale: undefined},
-	//"helmet": {sprite_index: undefined, image_index: undefined, image_xscale: undefined},
-	//"legs": {sprite_index: undefined, image_index: undefined, image_xscale: undefined},
-	//"gloves": {sprite_index: undefined, image_index: undefined, image_xscale: undefined},
-	//"boots": {sprite_index: undefined, image_index: undefined, image_xscale: undefined},
+	"helmet": {sprite_index: undefined, image_index: undefined, image_xscale: undefined},
+	"legs": {sprite_index: undefined, image_index: undefined, image_xscale: undefined},
+	"gloves": {sprite_index: undefined, image_index: undefined, image_xscale: undefined},
+	"boots": {sprite_index: undefined, image_index: undefined, image_xscale: undefined},
 };
 
 self.am.body.add_state("Idle",		"South",		spr_Human_Male_Idle,			0,		4);
