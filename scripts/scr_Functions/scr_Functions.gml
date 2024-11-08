@@ -18,7 +18,7 @@ function mark_unworn(_owner, _item) {
 	}
 }
 
-function wear(_owner, _type, _sprite_base, _frames_senw_idle, _num_frames_idle, _frames_senw_walk, _num_frames_walk){
+function wear(_owner, _type, _sprite_base, _frames_senw_idle, _num_frames_idle, _frames_senw_walk, _num_frames_walk, _frames_senw_attack, _num_frames_attack){
 	var _sprite = asset_get_index(_sprite_base+"_Idle")
 	_owner.am[$ _type].get("Idle", "South").sprite =  _sprite;
 	_owner.am[$ _type].get("Idle", "East").sprite =   _sprite;
@@ -54,6 +54,24 @@ function wear(_owner, _type, _sprite_base, _frames_senw_idle, _num_frames_idle, 
 	_owner.am[$ _type].get("Walk", "East").num_frames =   _num_frames_walk;
 	_owner.am[$ _type].get("Walk", "North").num_frames =  _num_frames_walk;
 	_owner.am[$ _type].get("Walk", "West").num_frames =   _num_frames_walk;
+	
+	var _sprite = asset_get_index(_sprite_base+"_Attack")
+	_owner.am[$ _type].get("Attack", "South").sprite =  _sprite;
+	_owner.am[$ _type].get("Attack", "East").sprite =   _sprite;
+	_owner.am[$ _type].get("Attack", "North").sprite =  _sprite;
+	_owner.am[$ _type].get("Attack", "West").sprite =   _sprite;
+	_owner.am[$ _type].get("Attack", "South").start_frame =  _frames_senw_attack[0];
+	_owner.am[$ _type].get("Attack", "East").start_frame =   _frames_senw_attack[1];
+	_owner.am[$ _type].get("Attack", "North").start_frame =  _frames_senw_attack[2];
+	_owner.am[$ _type].get("Attack", "West").start_frame =   _frames_senw_attack[3];
+	_owner.am[$ _type].get("Attack", "South").__.original_start_frame =  _frames_senw_attack[0];
+	_owner.am[$ _type].get("Attack", "East").__.original_start_frame =   _frames_senw_attack[1];
+	_owner.am[$ _type].get("Attack", "North").__.original_start_frame =  _frames_senw_attack[2];
+	_owner.am[$ _type].get("Attack", "West").__.original_start_frame =   _frames_senw_attack[3];
+	_owner.am[$ _type].get("Attack", "South").num_frames =  _num_frames_attack;
+	_owner.am[$ _type].get("Attack", "East").num_frames =   _num_frames_attack;
+	_owner.am[$ _type].get("Attack", "North").num_frames =  _num_frames_attack;
+	_owner.am[$ _type].get("Attack", "West").num_frames =   _num_frames_attack;
 	
 	var _keys = variable_struct_get_names(_owner.am);
 	for (var _i=0, _n=array_length(_keys); _i<_n; _i++) {
@@ -96,6 +114,23 @@ function unwear(_owner, _type) {
 	_owner.am[$ _type].get("Walk", "East").num_frames =   1;
 	_owner.am[$ _type].get("Walk", "North").num_frames =  1;
 	_owner.am[$ _type].get("Walk", "West").num_frames =   1;
+	
+	_owner.am[$ _type].get("Attack", "South").sprite = undefined;
+	_owner.am[$ _type].get("Attack", "East").sprite =  undefined;
+	_owner.am[$ _type].get("Attack", "North").sprite = undefined;
+	_owner.am[$ _type].get("Attack", "West").sprite =  undefined;
+	_owner.am[$ _type].get("Attack", "South").start_frame =  0;
+	_owner.am[$ _type].get("Attack", "East").start_frame =   0;
+	_owner.am[$ _type].get("Attack", "North").start_frame =  0;
+	_owner.am[$ _type].get("Attack", "West").start_frame =   0;
+	_owner.am[$ _type].get("Attack", "South").__.original_start_frame =  0;
+	_owner.am[$ _type].get("Attack", "East").__.original_start_frame =   0;
+	_owner.am[$ _type].get("Attack", "North").__.original_start_frame =  0;
+	_owner.am[$ _type].get("Attack", "West").__.original_start_frame =   0;
+	_owner.am[$ _type].get("Attack", "South").num_frames =  1;
+	_owner.am[$ _type].get("Attack", "East").num_frames =   1;
+	_owner.am[$ _type].get("Attack", "North").num_frames =  1;
+	_owner.am[$ _type].get("Attack", "West").num_frames =   1;
 	
 	var _keys = variable_struct_get_names(_owner.am);
 	for (var _i=0, _n=array_length(_keys); _i<_n; _i++) {

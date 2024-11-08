@@ -150,7 +150,7 @@ function SpriteManager(_name="") constructor {
 		var _state = self.states[self.current_state_index];
 		
 		if (!sprite_exists(_state.sprite)) {
-			if (_return_values)		return {sprite_index: _state.sprite, image_index: 0, image_xscale: self.last_image_xscale, state_data: _state};
+			if (_return_values)		return {sprite_index: _state.sprite, image_idx: 0, image_xscale: self.last_image_xscale, state_data: _state};
 			return;
 		}
 		
@@ -191,7 +191,7 @@ function SpriteManager(_name="") constructor {
 					
 					if (!_return_values) {
 						self.__owner.sprite_index = _state.sprite;
-						self.__owner.image_index = _index;
+						self.__owner.image_idx = _index;
 						self.__owner.image_xscale = abs(self.__owner.image_xscale) * (_state.flip_horizontal ? -1 : 1);
 					}
 					
@@ -213,38 +213,38 @@ function SpriteManager(_name="") constructor {
 					if (!_state.loops && self.counter == self.max_counter) _state.ended = true;
 				}
 				
-				if (_return_values) return {sprite_index: _state.sprite, image_index: _index, image_xscale: abs(self.__owner.image_xscale) * (_state.flip_horizontal ? -1 : 1), state_data: _state};
+				if (_return_values) return {sprite_index: _state.sprite, image_idx: _index, image_xscale: abs(self.__owner.image_xscale) * (_state.flip_horizontal ? -1 : 1), state_data: _state};
 			}
 			else {
-				if (_return_values)	return {sprite_index: self.last_sprite, image_index: self.last_index, image_xscale: self.last_image_xscale,  state_data: _state};
+				if (_return_values)	return {sprite_index: self.last_sprite, image_idx: self.last_index, image_xscale: self.last_image_xscale,  state_data: _state};
 			}
 		}
 		else {
-			if (_return_values)	return {sprite_index: self.last_sprite, image_index: self.last_index, image_xscale: self.last_image_xscale, state_data: _state};
+			if (_return_values)	return {sprite_index: self.last_sprite, image_idx: self.last_index, image_xscale: self.last_image_xscale, state_data: _state};
 		}		
 	}
 	
 	/// @func	pause()
-	/// @desc	pauses the active animation state if it's running. Throws an error of no active state has been set.
+	/// @desc	pauses the active animation state if it's running. Throws an error if no active state has been set.
 	static pause = function() {
 		if (is_running())	time_source_pause(self.__ts);
 	}
 	
 	/// @func	resume()
-	/// @desc	resumes the active animation state if it's paused. Throws an error of no active state has been set.
+	/// @desc	resumes the active animation state if it's paused. Throws an error if no active state has been set.
 	static resume = function() {
 		if (is_paused())	time_source_resume(self.__ts);
 	}
 	
 	/// @func	toggle_pause()
-	/// @desc	toggles the active animation state between running and paused. Throws an error of no active state has been set.
+	/// @desc	toggles the active animation state between running and paused. Throws an error if no active state has been set.
 	static toggle_pause = function() {
 		if (is_running())		pause();
 		else if (is_paused())	resume();
 	}
 	
 	/// @func	stop()
-	/// @desc	stops the active animation state and marks it as ended. Throws an error of no active state has been set.
+	/// @desc	stops the active animation state and marks it as ended. Throws an error if no active state has been set.
 	static stop = function() {
 		if (self.current_state_index == -1)	throw("[SpriteMan] ERROR: No active state+direction set");
 		
@@ -263,7 +263,7 @@ function SpriteManager(_name="") constructor {
 	}
 	
 	/// @func	has_started()
-	/// @desc	checks whether the active state has started. Throws an error of no active state has been set.
+	/// @desc	checks whether the active state has started. Throws an error if no active state has been set.
 	/// @return	{Bool}	whether the active state has started
 	static has_started = function() {
 		if (self.current_state_index == -1)	throw("[SpriteMan] ERROR: No active state+direction set");
@@ -271,7 +271,7 @@ function SpriteManager(_name="") constructor {
 	}
 	
 	/// @func	has_ended()
-	/// @desc	checks whether the active state has ended. Throws an error of no active state has been set.
+	/// @desc	checks whether the active state has ended. Throws an error if no active state has been set.
 	/// @return	{Bool}	whether the active state has ended
 	static has_ended = function() {
 		if (self.current_state_index == -1)	throw("[SpriteMan] ERROR: No active state+direction set");
@@ -279,7 +279,7 @@ function SpriteManager(_name="") constructor {
 	}
 	
 	/// @func	is_running()
-	/// @desc	checks whether the active state is running. Throws an error of no active state has been set.
+	/// @desc	checks whether the active state is running. Throws an erroriof no active state has been set.
 	/// @return	{Bool}	whether the active state is running
 	static is_running = function() {
 		if (self.current_state_index == -1)	throw("[SpriteMan] ERROR: No active state+direction set");
@@ -287,7 +287,7 @@ function SpriteManager(_name="") constructor {
 	}
 	
 	/// @func	is_paused()
-	/// @desc	checks whether the active state is paused. Throws an error of no active state has been set.
+	/// @desc	checks whether the active state is paused. Throws an error if no active state has been set.
 	/// @return	{Bool}	whether the active state is paused
 	static is_paused = function() {
 		if (self.current_state_index == -1)	throw("[SpriteMan] ERROR: No active state+direction set");

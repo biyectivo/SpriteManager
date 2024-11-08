@@ -15,6 +15,8 @@
     {"name":"inst_46CD9329","path":"rooms/room_Demo_2/room_Demo_2.yy",},
     {"name":"inst_75A035BF","path":"rooms/room_Demo_2/room_Demo_2.yy",},
     {"name":"inst_5CAE43E9","path":"rooms/room_Demo_2/room_Demo_2.yy",},
+    {"name":"inst_48A4FA0B","path":"rooms/room_Demo_2/room_Demo_2.yy",},
+    {"name":"inst_7E4CE4A0","path":"rooms/room_Demo_2/room_Demo_2.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -40,16 +42,22 @@
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":388.0,"y":240.0,},
         {"$GMRInstance":"v1","%Name":"inst_7E174C61","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":20,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_7E174C61","objectId":{"name":"obj_Item","path":"objects/obj_Item/obj_Item.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_Item","path":"objects/obj_Item/obj_Item.yy",},"propertyId":{"name":"key","path":"objects/obj_Item/obj_Item.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"Leather_Pants",},
-          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":424.0,"y":184.0,},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":420.0,"y":192.0,},
         {"$GMRInstance":"v1","%Name":"inst_61042755","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":18,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_61042755","objectId":{"name":"obj_Item","path":"objects/obj_Item/obj_Item.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_Item","path":"objects/obj_Item/obj_Item.yy",},"propertyId":{"name":"key","path":"objects/obj_Item/obj_Item.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"Cotton_Shirt",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":548.0,"y":264.0,},
         {"$GMRInstance":"v1","%Name":"inst_75A035BF","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":19,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_75A035BF","objectId":{"name":"obj_Item","path":"objects/obj_Item/obj_Item.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_Item","path":"objects/obj_Item/obj_Item.yy",},"propertyId":{"name":"key","path":"objects/obj_Item/obj_Item.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"Cotton_Pants",},
-          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":508.0,"y":184.0,},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":508.0,"y":192.0,},
         {"$GMRInstance":"v1","%Name":"inst_5CAE43E9","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":21,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_5CAE43E9","objectId":{"name":"obj_Item","path":"objects/obj_Item/obj_Item.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_Item","path":"objects/obj_Item/obj_Item.yy",},"propertyId":{"name":"key","path":"objects/obj_Item/obj_Item.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"Leather_Helmet",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":424.0,"y":288.0,},
+        {"$GMRInstance":"v1","%Name":"inst_48A4FA0B","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":12,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_48A4FA0B","objectId":{"name":"obj_Item","path":"objects/obj_Item/obj_Item.yy",},"properties":[
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_Item","path":"objects/obj_Item/obj_Item.yy",},"propertyId":{"name":"key","path":"objects/obj_Item/obj_Item.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"Sword",},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":388.0,"y":152.0,},
+        {"$GMRInstance":"v1","%Name":"inst_7E4CE4A0","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":13,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_7E4CE4A0","objectId":{"name":"obj_Item","path":"objects/obj_Item/obj_Item.yy",},"properties":[
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_Item","path":"objects/obj_Item/obj_Item.yy",},"propertyId":{"name":"key","path":"objects/obj_Item/obj_Item.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"Axe",},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":544.0,"y":148.0,},
       ],"layers":[],"name":"Items","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRTileLayer":"","%Name":"Collision","depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Collision","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":45,"SerialiseWidth":80,"TileCompressedData":[
           -10,-2147483648,-29,0,-51,-2147483648,-59,0,-21,-2147483648,-59,0,-21,-2147483648,-59,0,-21,-2147483648,

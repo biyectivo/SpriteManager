@@ -55,7 +55,7 @@ switch(room) {
 			
 			
 			if (obj_Human.inventory[_i] != undefined) {
-				draw_sprite(spr_Items, obj_Human.inventory[_i].image_index, _x1 + (_x2-_x1)/2 + 1, _h-18);
+				draw_sprite(spr_Items, obj_Human.inventory[_i].image_idx, _x1 + (_x2-_x1)/2 + 1, _h-18);
 				if (obj_Human.inventory[_i].worn) {
 					draw_rectangle_color(_x1, _h-25, _x2, _h-10, c_lime, c_lime, c_lime, c_lime, true);
 				}
