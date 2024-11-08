@@ -20,5 +20,8 @@ switch(room) {
 		break;
 	case room_Demo_2:
 		layer_set_visible(layer_get_id("Collision"), false);
+		call_later(2, time_source_units_frames, function() {
+			Camera.move_smoothness = 0.2;
+		}, false);
 		break;
 }

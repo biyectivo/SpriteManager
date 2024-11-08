@@ -191,7 +191,7 @@ function SpriteManager(_name="") constructor {
 					
 					if (!_return_values) {
 						self.__owner.sprite_index = _state.sprite;
-						self.__owner.image_idx = _index;
+						self.__owner.image_index = _index;
 						self.__owner.image_xscale = abs(self.__owner.image_xscale) * (_state.flip_horizontal ? -1 : 1);
 					}
 					
