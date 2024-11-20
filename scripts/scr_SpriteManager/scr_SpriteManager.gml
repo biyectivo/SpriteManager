@@ -301,4 +301,4 @@ function SpriteManager(_name="") constructor {
 	}
 }
 
-show_debug_message($"[SpriteMan] Welcome to SpriteMan {SPRITEMAN_VERSION}, an easy to use sprite animation manager, by manta ray");
+show_debug_message($"[SpriteMan] Welcome to SpriteMan {SPRITEMAN_VERSION}, an easy to use sprite animation manager for Gamemaker, by manta ray");
