@@ -70,12 +70,15 @@ switch(room) {
 			_x1 += (_width + _spacing);
 		}
 		
+		// Show sprites
+		
+		
+		
 		
 		draw_set_font(fnt_Test);
 		draw_set_halign(fa_center);
 		draw_set_valign(fa_top);
-		draw_text_color(display_get_gui_width()/2, 5, "SpriteMan "+SPRITEMAN_VERSION+" by manta ray\nAn easy to use sprite animation manager for Gamemaker / Demo", c_white, c_white, c_white, c_white, 1);
-		draw_text_color(display_get_gui_width()/2, 50, "WASD: move, E: attack, LMB: wear/unwear, RMB: drop", c_white, c_white, c_white, c_white, 1);
-		
+		draw_text_color(display_get_gui_width()/2, 0, "SpriteMan "+SPRITEMAN_VERSION+" by manta ray\nAn easy to use sprite animation manager for Gamemaker / Demo\nControls: [WASD] move [E] attack [LMB] pickup/wear/unwear [RMB] drop", c_white, c_white, c_white, c_white, 1);
+		draw_text_color(display_get_gui_width()/2, display_get_gui_height()-20, "Hold [RMB] over player / gate to see original sprite", c_white, c_white, c_white, c_white, 1);
 		break;
 }
